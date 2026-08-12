@@ -1,0 +1,58 @@
+body{
+    font-family:monospace;
+    margin: 20px;
+    display:block;
+}
+
+.portrait{
+    width: 130px;
+    box-shadow: 5px 5px 5px  #8c1b136f;
+}
+
+
+.card{
+
+    display:flex;
+    justify-content: space-around;
+    padding: 23px;
+    width: 400px;
+
+    margin: 0 auto;   
+    border-bottom: 5px solid #8c1c13;
+    background-color: #e7d7c1;
+
+
+
+}
+
+.blueline{
+
+    border-radius: 5px;
+
+
+}
+.colums{
+    text-align: center;
+}
+.website_btn{
+    background-color: #bf4342;
+    color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+.website_btn:hover{
+    background-color: #ed9191;
+}
+/* 
+.red_circle{
+
+    height: 100px;
+    width: 100px;
+    background: red;
+    border-radius: 100%;
+
+    margin: 90px auto;
+
+
+
+} */
